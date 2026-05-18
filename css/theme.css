@@ -19,6 +19,8 @@
 
     --color-main-background: #FFFFFF;
     --color-main-text: #222222;
+    --color-icon: var(--color-primary-element, #0068A2);
+    --color-icon-light: var(--color-primary-element-light, #00A1DE);
 
     --grid-base: 8px;
     --radius-default: 6px;

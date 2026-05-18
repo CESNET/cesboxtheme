@@ -1,3 +1,8 @@
+/**
+ * SPDX-FileCopyrightText: 2026 CESNET
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
+
 document.addEventListener('DOMContentLoaded', function() {
     // Initialize Feather icons
     if (typeof feather !== 'undefined') {

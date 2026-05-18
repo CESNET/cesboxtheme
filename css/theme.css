@@ -1,0 +1,31 @@
+/**
+ * CesBox / CESNET Theme — CSS Variable Overrides
+ * WCAG 2.1 AA compliant
+ * Injected on every page (login + logged-in)
+ */
+
+:root {
+    --color-primary-element: #0068A2;
+    --color-primary-element-hover: #005885;
+    --color-primary-element-light: #00A1DE;
+    --color-primary-element-text: #FFFFFF;
+
+    --color-text-maxcontrast: #5A5A5A;
+    --color-border-maxcontrast: #AAAAAA;
+
+    --color-success: #28A745;
+    --color-warning: #F27930;
+    --color-error: #DC3545;
+
+    --color-main-background: #FFFFFF;
+    --color-main-text: #222222;
+
+    --grid-base: 8px;
+    --radius-default: 6px;
+    --radius-large: 8px;
+
+    --font-face: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-size-body: 16px;
+    --font-size-small: 14px;
+    --font-size-caption: 12px;
+}

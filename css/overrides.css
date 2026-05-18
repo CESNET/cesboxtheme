@@ -1,0 +1,54 @@
+/**
+ * CesBox / CESNET Theme — Aggressive UI Overrides
+ * Injected before theming-app compiled CSS to survive upgrades
+ */
+
+/* Header bar */
+#header {
+    background: linear-gradient(180deg, #0068A2, #005885) !important;
+}
+
+/* Focus states */
+*:focus-visible,
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #00A1DE !important;
+    outline-offset: 2px !important;
+}
+
+/* Form inputs */
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    border-color: var(--color-border-maxcontrast);
+    border-radius: 4px;
+}
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus {
+    border-color: var(--color-primary-element-light);
+}
+
+/* Buttons */
+button.primary,
+.button.primary {
+    background-color: var(--color-primary-element);
+    color: var(--color-primary-element-text);
+    border-radius: var(--radius-default);
+}
+button.primary:hover,
+.button.primary:hover {
+    background-color: var(--color-primary-element-hover);
+}
+
+/* Links */
+a {
+    color: var(--color-primary-element);
+}
+a:hover,
+a:focus {
+    color: var(--color-primary-element-hover);
+}
